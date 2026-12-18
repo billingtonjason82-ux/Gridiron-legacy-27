@@ -1,0 +1,6 @@
+{
+  "name": "Gridiron Legacy 27",
+  "description": "Tactical pro football head coach and rookie career simulation with live match playcalling, dynamic trades, draft room, media storylines, and multi-decade Hall of Fame history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
